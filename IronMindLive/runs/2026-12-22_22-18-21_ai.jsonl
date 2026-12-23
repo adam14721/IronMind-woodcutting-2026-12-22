@@ -1,0 +1,30 @@
+{"t": "tick", "tick": 3507, "saw": "04nnn111", "hit": true, "do": "drop logs", "log": 0, "ticks": 1, "inv_logs": 6, "hp": 97}
+{"t": "tick", "tick": 3508, "saw": "14nng111", "hit": false, "do": "chop same tree", "log": 0, "ticks": 1, "inv_logs": 2, "hp": 97}
+{"t": "tick", "tick": 3509, "saw": "02ngc111", "hit": true, "do": "chop same tree", "log": 0, "ticks": 1, "inv_logs": 2, "hp": 97}
+{"t": "tick", "tick": 3510, "saw": "12gcc111", "hit": false, "do": "drop logs", "log": 0, "ticks": 1, "inv_logs": 2, "hp": 97}
+{"t": "tick", "tick": 3511, "saw": "02ccg111", "hit": true, "do": "chop same tree", "log": 1, "ticks": 1, "inv_logs": 1, "hp": 97}
+{"t": "tick", "tick": 3512, "saw": "12cgc111", "hit": false, "do": "click ground", "log": 0, "ticks": 1, "inv_logs": 2, "hp": 97}
+{"t": "tick", "tick": 3513, "saw": "02gcg111", "hit": true, "do": "chop same tree", "log": 1, "ticks": 1, "inv_logs": 2, "hp": 97}
+{"t": "tick", "tick": 3514, "saw": "12cgc011", "hit": false, "do": "nothing", "log": 0, "ticks": 1, "inv_logs": 3, "hp": 97, "wanted": "drop logs", "showed": {"t": "hover", "tick": 3515, "ms": 1797977906164, "option": "Use", "target": "<col=ff9040>Teak logs</col>", "id": 0, "p0": 5, "p1": 9764864, "sx": 2725, "sy": 9767512, "mx": 623, "my": 265, "menu_open": false}}
+{"t": "tick", "tick": 3515, "saw": "02gcn011", "hit": true, "do": "chop other tree", "log": 0, "ticks": 1, "inv_logs": 3, "hp": 97}
+{"t": "tick", "tick": 3516, "saw": "12cnc101", "hit": false, "do": "nothing", "log": 0, "ticks": 1, "inv_logs": 3, "hp": 97, "wanted": "drop logs", "showed": {"t": "hover", "tick": 3517, "ms": 1797977907404, "option": "Use", "target": "<col=ff9040>Teak logs</col>", "id": 0, "p0": 5, "p1": 9764864, "sx": 2725, "sy": 9767512, "mx": 623, "my": 265, "menu_open": false}}
+{"t": "tick", "tick": 3517, "saw": "02ncn101", "hit": true, "do": "chop same tree", "log": 0, "ticks": 1, "inv_logs": 3, "hp": 97}
+{"t": "tick", "tick": 3518, "saw": "12cnc101", "hit": false, "do": "nothing", "log": 1, "ticks": 1, "inv_logs": 3, "hp": 97, "wanted": "drop logs", "showed": {"t": "hover", "tick": 3519, "ms": 1797977908604, "option": "Use", "target": "<col=ff9040>Teak logs</col>", "id": 0, "p0": 5, "p1": 9764864, "sx": 2725, "sy": 9767512, "mx": 623, "my": 265, "menu_open": false}}
+{"t": "tick", "tick": 3519, "saw": "02ncn101", "hit": true, "do": "chop same tree", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3520, "saw": "12cnc101", "hit": false, "do": "nothing", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97, "wanted": "drop logs", "showed": {"t": "hover", "tick": 3521, "ms": 1797977909804, "option": "Use", "target": "<col=ff9040>Teak logs</col>", "id": 0, "p0": 2, "p1": 9764864, "sx": 2722, "sy": 9767512, "mx": 665, "my": 229, "menu_open": false}}
+{"t": "tick", "tick": 3521, "saw": "02ncn101", "hit": true, "do": "chop same tree", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3522, "saw": "12cnc101", "hit": false, "do": "nothing", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97, "wanted": "drop logs", "showed": {"t": "hover", "tick": 3523, "ms": 1797977911044, "option": "Use", "target": "<col=ff9040>Teak logs</col>", "id": 0, "p0": 2, "p1": 9764864, "sx": 2722, "sy": 9767512, "mx": 665, "my": 229, "menu_open": false}}
+{"t": "tick", "tick": 3523, "saw": "02ncn111", "hit": true, "do": "chop same tree", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3524, "saw": "12cnc111", "hit": false, "do": "click ground", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3525, "saw": "02ncg111", "hit": true, "do": "chop same tree", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3526, "saw": "12cgc111", "hit": false, "do": "click ground", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3527, "saw": "02gcg111", "hit": true, "do": "chop same tree", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3528, "saw": "12cgc111", "hit": false, "do": "click ground", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3529, "saw": "02gcg111", "hit": true, "do": "chop same tree", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3530, "saw": "12cgc111", "hit": false, "do": "click ground", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3531, "saw": "02gcg111", "hit": true, "do": "chop same tree", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3532, "saw": "12cgc111", "hit": false, "do": "click ground", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3533, "saw": "02gcg111", "hit": true, "do": "chop same tree", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3534, "saw": "12cgc111", "hit": false, "do": "click ground", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3535, "saw": "02gcg111", "hit": true, "do": "chop same tree", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}
+{"t": "tick", "tick": 3536, "saw": "12cgc111", "hit": false, "do": "click ground", "log": 0, "ticks": 1, "inv_logs": 4, "hp": 97}

@@ -1,0 +1,27 @@
+IronMind woodcutting, saved 22 December 2026
+============================================
+
+The finished teak AI, saved before starting on mining.
+
+SCORES (10 minute runs at 1x XP, standing at 2773, 2699 unless it says otherwise)
+  Woodcutting 99, normal trees             AI            195,330 XP an hour
+  Woodcutting 99, normal trees             nearest tree   87,273 (stopped after 3 min 44 s)
+  Woodcutting 62, normal trees             nearest tree   69,870
+  Woodcutting 61, 2 logs and 6 seconds     AI            115,260
+  Woodcutting 61, 2 logs and 6 seconds     nearest tree   62,220 (at 2185, 2989)
+Axe: 3rd age. Setup for the AI: magic shortbow on Rapid with no arrows, Auto Retaliate on,
+2 birds hitting on alternate ticks.
+
+WHAT'S IN HERE
+  IronMindLive   the whole program: code, what the AI learned (brain), every run, and the recorder.
+                 Only .venv is left out. It is made again the first time you run something.
+  server         the woodcutting and potato code from your RSMod server, and the potato's saved
+                 settings. These are for reference; you only need them if the server's own copies
+                 get lost or changed.
+Your game account and the rest of the server are not in this save.
+
+TO GO BACK TO THIS VERSION
+  1. Close any IronMind windows.
+  2. Rename C:\Users\adamm\Desktop\IronMindLive to something else, so nothing is lost.
+  3. Copy the IronMindLive folder from this save to your Desktop.
+  4. Start RSProx with the "Start RSProx.cmd" inside it, then run "1 Check.cmd".

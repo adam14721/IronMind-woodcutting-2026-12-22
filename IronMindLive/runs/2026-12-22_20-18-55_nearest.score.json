@@ -1,0 +1,29 @@
+{
+  "ended": "you moved the mouse",
+  "full_run": false,
+  "tree": "teak",
+  "tree_settings": {
+    "logs_max": "2",
+    "logs_min": "2",
+    "respawn_sec_max": "6",
+    "respawn_sec_min": "6",
+    "seed": "907"
+  },
+  "policy": "nearest",
+  "minutes": 1.17,
+  "logs": 15,
+  "by_tree": {
+    "teak": 15
+  },
+  "logs_per_hour": 769,
+  "xp": 1275,
+  "xp_per_hour": 65385,
+  "xp_rate": 1.0,
+  "normal_xp_per_hour": 65385,
+  "level_start": 61,
+  "level_end": 61,
+  "idle_percent": 6.0,
+  "decisions": 8,
+  "clicks": 8,
+  "refused_clicks": 0
+}

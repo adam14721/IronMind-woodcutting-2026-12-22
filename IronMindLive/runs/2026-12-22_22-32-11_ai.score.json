@@ -1,0 +1,38 @@
+{
+  "ended": "finished",
+  "full_run": true,
+  "tree": "teak",
+  "tree_settings": {
+    "logs_max": "2",
+    "logs_min": "2",
+    "respawn_sec_max": "6",
+    "respawn_sec_min": "6",
+    "seed": "907"
+  },
+  "policy": "ai",
+  "spot": [
+    2773,
+    2699
+  ],
+  "minutes": 2.0,
+  "logs": 48,
+  "by_tree": {
+    "teak": 48
+  },
+  "logs_per_hour": 1440,
+  "xp": 4080,
+  "xp_per_hour": 122400,
+  "xp_rate": 1.0,
+  "normal_xp_per_hour": 122400,
+  "level_start": 61,
+  "level_end": 61,
+  "idle_percent": 0.0,
+  "decisions": 200,
+  "clicks": 193,
+  "refused_clicks": 0,
+  "dropping": "left-click",
+  "log_showed": "'Drop' at 581, 229",
+  "hit_percent": 50.0,
+  "late_ticks": 0,
+  "hours_practised": 183.3
+}

@@ -1,0 +1,38 @@
+{
+  "ended": "it can't click your logs any more (the game showed nothing)",
+  "full_run": false,
+  "tree": "teak",
+  "tree_settings": {
+    "logs_max": "2",
+    "logs_min": "2",
+    "respawn_sec_max": "6",
+    "respawn_sec_min": "6",
+    "seed": "907"
+  },
+  "policy": "ai",
+  "spot": [
+    2773,
+    2699
+  ],
+  "minutes": 0.27,
+  "logs": 5,
+  "by_tree": {
+    "teak": 5
+  },
+  "logs_per_hour": 1111,
+  "xp": 425,
+  "xp_per_hour": 94444,
+  "xp_rate": 1.0,
+  "normal_xp_per_hour": 94444,
+  "level_start": 61,
+  "level_end": 61,
+  "idle_percent": 3.7,
+  "decisions": 28,
+  "clicks": 23,
+  "refused_clicks": 25,
+  "dropping": "left-click",
+  "log_showed": null,
+  "hit_percent": 51.9,
+  "late_ticks": 0,
+  "hours_practised": 183.3
+}

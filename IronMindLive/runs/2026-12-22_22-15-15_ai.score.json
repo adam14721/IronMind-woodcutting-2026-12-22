@@ -1,0 +1,38 @@
+{
+  "ended": "left-clicking a log doesn't drop it (the game showed 'Use' at 581, 229 and 'Use' at 581, 229 with Shift). Turn on 'Shift click to drop items' in the game settings, or make Drop the left-click option",
+  "full_run": false,
+  "tree": "teak",
+  "tree_settings": {
+    "logs_max": "2",
+    "logs_min": "2",
+    "respawn_sec_max": "6",
+    "respawn_sec_min": "6",
+    "seed": "907"
+  },
+  "policy": "ai",
+  "spot": [
+    2773,
+    2699
+  ],
+  "minutes": 0.13,
+  "logs": 2,
+  "by_tree": {
+    "teak": 2
+  },
+  "logs_per_hour": 923,
+  "xp": 170,
+  "xp_per_hour": 78462,
+  "xp_rate": 1.0,
+  "normal_xp_per_hour": 78462,
+  "level_start": 61,
+  "level_end": 61,
+  "idle_percent": 7.7,
+  "decisions": 13,
+  "clicks": 11,
+  "refused_clicks": 7,
+  "dropping": "not needed yet",
+  "log_showed": "the game showed 'Use' at 581, 229 and 'Use' at 581, 229 with Shift",
+  "hit_percent": 46.2,
+  "late_ticks": 0,
+  "hours_practised": 183.3
+}
